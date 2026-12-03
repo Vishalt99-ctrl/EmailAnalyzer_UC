@@ -50,7 +50,7 @@ using (var scope = app.Services.CreateScope())
 
     dbContext.Database.Migrate();
 }
-
+// hello vishal bhai
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
